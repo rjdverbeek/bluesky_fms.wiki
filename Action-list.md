@@ -8,3 +8,4 @@ Additions to BlueSky based on version from Remon van den Brandt/René Verbeek:
 * Added flight logger plugin
 * Added run batch plugin
 * Updated settings.cfg and test.scn
+* Excluded BADA data from Version Control
